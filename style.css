@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    background-color: #f0f8ff;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    color: darkblue;
+    margin-top: 20px;
+}
+
+.wiki-frame {
+    position: fixed;
+    top: 90px;
+    left: 10px;
+    width: 350px;
+    height: 300px;
+    border: 2px solid black;
+}
+
+.map-area {
+    margin-left: 380px;
+    margin-top: 80px;
+    padding: 10px;
+}
+
+.map-area h2 {
+    text-align: center;
+    color: darkgreen;
+}
+
+.google-map {
+    width: 95%;
+    height: 450px;
+    border: 2px solid black;
+}
+
+a {
+    color: red;
+    text-decoration: none;
+    margin-left: 10px;
+}
